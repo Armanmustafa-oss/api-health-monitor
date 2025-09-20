@@ -1,0 +1,52 @@
+{
+  "apis": [
+    {
+      "name": "Weather API",
+      "url": "https://api.openweathermap.org/data/2.5/weather?q=London&appid=demo",
+      "category": "Weather",
+      "timeout": 5
+    },
+    {
+      "name": "Social Posts API",
+      "url": "https://jsonplaceholder.typicode.com/posts",
+      "category": "Social Media",
+      "timeout": 5
+    },
+    {
+      "name": "User Profiles API",
+      "url": "https://jsonplaceholder.typicode.com/users",
+      "category": "Social Media",
+      "timeout": 5
+    },
+    {
+      "name": "Exchange Rates API",
+      "url": "https://api.exchangerate-api.com/v4/latest/USD",
+      "category": "Financial",
+      "timeout": 5
+    },
+    {
+      "name": "Crypto Rates API",
+      "url": "https://api.coinbase.com/v2/exchange-rates",
+      "category": "Financial",
+      "timeout": 5
+    },
+    {
+      "name": "E-commerce Products",
+      "url": "https://fakestoreapi.com/products",
+      "category": "E-commerce",
+      "timeout": 5
+    },
+    {
+      "name": "Product Categories",
+      "url": "https://fakestoreapi.com/products/categories",
+      "category": "E-commerce",
+      "timeout": 5
+    },
+    {
+      "name": "News Feed Simulation",
+      "url": "https://jsonplaceholder.typicode.com/posts?_limit=5",
+      "category": "News",
+      "timeout": 5
+    }
+  ]
+}
